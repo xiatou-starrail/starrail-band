@@ -1,0 +1,42 @@
+{
+  "item": {
+    "id": "com.xiatou.starrail",
+    "restype": "quick_app",
+    "name": "星穹铁道",
+    "description": "跑在小米手环 10 上的星穹铁道主题小游戏合集。抽卡（限定池、常驻池、保底、开场动画、翻卡结算）、模拟宇宙（五行世界、六条命途、12 条祝福）、混沌回忆（三波敌人、四人配队、弱点击破）、9 张光锥与专属加成、六名角色可升到 80 级的养成，全部离线运行，数据存本地。",
+    "preview": [
+      "media/3270.png",
+      "media/3271.png",
+      "media/3266.png",
+      "media/3267.png"
+    ],
+    "icon": "media/3268.webp",
+    "cover": "media/3302.png",
+    "author": [
+      {
+        "name": "cn3676",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "开源仓库",
+      "url": "https://github.com/xiatou-starrail/starrail-band",
+      "icon": "github-logo"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.9.21",
+      "file_name": "downloads/星穹铁道_v1.9.21_release.rpk",
+      "versionCode": 37
+    },
+    "xmb10nfc": {
+      "version": "1.9.21",
+      "file_name": "downloads/星穹铁道_v1.9.21_release.rpk",
+      "versionCode": 37
+    }
+  },
+  "ext": {}
+}
