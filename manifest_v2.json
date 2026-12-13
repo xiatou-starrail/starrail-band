@@ -15,7 +15,8 @@
     "cover": "media/3302.png",
     "author": [
       {
-        "name": "cn3676",
+        "name": "XiaTou",
+        "author_url": "https://github.com/xiatou-starrail",
         "bindABAccount": true
       }
     ]
